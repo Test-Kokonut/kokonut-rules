@@ -12,7 +12,7 @@ const lines = text.replace(/\n$/, '').split('\n');
 
 test('the parts, in order', () => {
   assert.deepStrictEqual(lines.filter((l) => l.startsWith('#')), [
-    '# How to work for George', '## 🎯 Purpose', '## 💬 Tone', '## Replies', '## Work', '## Safety (strict)',
+    '# How to work for George', '## 🎯 Purpose', '## 💬 Tone', '## Replies (strict)', '## Work', '## Safety (strict)',
   ]);
 });
 
