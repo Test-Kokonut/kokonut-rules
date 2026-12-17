@@ -50,6 +50,8 @@ test('rule 9 shows the two lines only on ask or unclear scope, rule 12 limits an
   assert.match(rule12, /A deletion: look at what is there first; what his order did not name stays/, 'what he did not name stays');
   assert.match(rule12, /a folder and all its contents, when he names them, go/, 'a named folder goes whole');
   assert.match(rule12, /a backstop, not proof of approval/);
+  assert.match(rule12, /a chat keeps its own department's part up to date itself/, 'a chat writes its own part of the website');
+  assert.match(rule12, /A Company-wide number there changes only on his yes/, 'Company-wide numbers stay his');
   const { NOT_PINNED } = require('../.claude/hooks/purpose.js');
   assert.match(NOT_PINNED, /Rule 9 says when/, 'the reminder points to rule 9');
   assert.doesNotMatch(NOT_PINNED, /gated step|unclear scope/, 'the reminder does not restate rule 9');
